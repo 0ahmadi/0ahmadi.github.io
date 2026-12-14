@@ -16,6 +16,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Rebuild the blog post list (blog/posts.json) from the markdown files in blog/posts/
+      - name: Build blog index
+        run: python3 blog/build_index.py
+
       # Compile the CV with XeLaTeX (required by fontspec)
       - uses: xu-cheng/latex-action@v3
         with:
