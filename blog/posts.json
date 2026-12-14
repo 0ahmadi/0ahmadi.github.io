@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "hello-blog",
+    "title": "Hello, blog! A test post with a neuron",
+    "date": "2026-12-13",
+    "summary": "A first post that tests everything the blog can do - images, code boxes, LaTeX formulas, tables and more.",
+    "tags": [
+      "test",
+      "neuroscience"
+    ]
+  }
+]

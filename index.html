@@ -7,12 +7,7 @@
         <link rel="icon" type="image/png" href="assets/favicon.png" />
         <link rel="stylesheet" href="style.css" />
 
-        <!-- Blog: math + code-block rendering (CDN, no build step) -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
-        <link
-            rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-light.min.css"
-        />
+        <!-- Blog styles (markdown / code / math libraries are loaded on demand from blog/vendor) -->
         <link rel="stylesheet" href="blog/blog.css" />
     </head>
     <body>
@@ -23,7 +18,7 @@
                     <li><a href="#home" data-tab="home">Home</a></li>
                     <!-- <li><a href="#about"    data-tab="about">About</a></li> -->
                     <li><a href="#projects" data-tab="projects">Projects</a></li>
-                    <!-- <li><a href="#blog"     data-tab="blog">Blog</a></li> -->
+                    <li><a href="#blog" data-tab="blog">Blog</a></li>
                 </ul>
             </div>
         </nav>
@@ -289,11 +284,7 @@
             <p>© 2025 Ali Ahmadi Roghabadi</p>
         </footer>
 
-        <!-- Blog: markdown parser, syntax highlighting, LaTeX rendering (CDN) -->
-        <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+        <!-- Blog engine (must come before main.js) -->
         <script src="blog/blog.js"></script>
 
         <script src="main.js"></script>
